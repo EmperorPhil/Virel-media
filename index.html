@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Virel Media</title>
+    <meta name="claude:search"
+        content="Virel Media creative portfolio website. Visitors read an introduction, browse services, filter a media gallery and graphic design work, and send a message. Cinematic blue and white style.">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Libre+Caslon+Display&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="fx" aria-hidden="true"><canvas id="sky"></canvas>
+        <div id="orb"><i></i><i></i></div><img id="cam" src="img/hero.jpg" alt="">
+    </div>
+    <div id="bar"></div>
+    <header><a class="brand" href="#home"><b>V</b> Virel Media</a><button id="menu" aria-expanded="false"
+            aria-controls="nav">Menu</button>
+        <nav id="nav"><a href="#home">Home</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a
+                href="#graphic-design">Graphic Design</a><a href="#contact">Contact</a><a class="btn"
+                href="#contact">Let’s Talk</a></nav>
+    </header>
+    <section id="home" class="story" data-scene="0">
+        <div class="stage">
+            <div class="lines"></div>
+            <div class="scene s0">
+                <p class="tag ln">Capture. Create. Inspire.</p>
+                <h1><span class="ln">Turning Moments</span><span class="ln">into Lasting</span><span
+                        class="ln"><em>Stories.</em></span></h1>
+                <p class="ln">I’m a Videographer, Video Editor, Photographer and Graphic Designer, dedicated to bringing
+                    your ideas to life with creativity and precision.</p>
+                <div class="ln"><a class="btn" href="#portfolio">Explore My Work</a> <a class="btn ghost"
+                        href="#contact">Get In Touch</a></div>
+            </div>
+            <div class="scene s1">
+                <div class="ln">
+                    <h3>Events</h3>
+                    <p>Professional coverage for church events, concerts, parties and more.</p>
+                </div>
+                <div class="ln">
+                    <h3>Photography</h3>
+                    <p>Weddings, portraits and street photography.</p>
+                </div>
+                <div class="ln">
+                    <h3>Short Form Content</h3>
+                    <p>Trend-ready videos for TikTok, Reels and Shorts.</p>
+                </div>
+            </div>
+            <div class="scene s2">
+                <h2><span class="ln">Let’s Work</span><span class="ln">Together</span></h2>
+                <p class="ln">Have a project in mind? Need professional coverage or creative support? I’d love to hear
+                    from you.</p>
+                <div class="ln"><a class="btn" href="#contact">Get In Touch</a></div>
+            </div>
+            <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+        </div>
+    </section>
+    <section id="services" class="center">
+        <h2>What I Do Best</h2>
+        <p>Comprehensive visual solutions tailored to your needs.</p>
+        <div class="grid">
+            <article class="card"><img src="media/event-3-poster.jpg" alt="">
+                <h3>Events</h3>
+                <p>Professional coverage for church events, concerts, parties and more.</p><a href="#portfolio"
+                    data-go="events">Learn more</a>
+            </article>
+            <article class="card"><img src="media/wedding-2.jpg" alt="">
+                <h3>Photography</h3>
+                <p>Weddings, portraits and street photography.</p><a href="#portfolio" data-go="photography">Learn
+                    more</a>
+            </article>
+            <article class="card"><img src="media/short-3-poster.jpg" alt="">
+                <h3>Short Form Content</h3>
+                <p>Trend-ready videos for TikTok, Reels and Shorts.</p><a href="#portfolio" data-go="short">Learn
+                    more</a>
+            </article>
+            <article class="card"><img src="media/design-4.jpg" alt="">
+                <h3>Graphic Design</h3>
+                <p>Posters, flyers and social media designs.</p><a href="#graphic-design" data-go="design">Learn
+                    more</a>
+            </article>
+        </div>
+    </section>
+    <section id="portfolio">
+        <h2><em>My</em> Work Speaks</h2>
+        <p>A selection of projects across events, weddings, photography and short form.</p>
+        <div class="tabs"><button data-f="all" aria-pressed="true">All</button><button data-f="events"
+                aria-pressed="false">Events</button><button data-f="weddings"
+                aria-pressed="false">Weddings</button><button data-f="photography"
+                aria-pressed="false">Photography</button><button data-f="short" aria-pressed="false">Short Form</button>
+        </div>
+        <div class="gallery" id="work"></div>
+    </section>
+    <section id="graphic-design" class="tint">
+        <h2>Graphic Design</h2>
+        <p>Posters, flyers, thumbnails and social media designs.</p>
+        <div class="gallery" id="designs"></div>
+    </section>
+    <section id="contact" class="contact">
+        <div>
+            <h2>Let’s Work Together</h2>
+            <p>Have a project in mind? Need professional coverage or creative support? I’d love to hear from you.</p>
+            <p><b>Email</b><br><a href="mailto:simply.virel@gmail.com">simply.virel@gmail.com</a></p>
+            <p><b>Instagram</b><br>@virel_creative</p>
+            <p><b>Location</b><br>Lagos, Nigeria</p>
+        </div><img src="img/studio.jpg" alt="Studio light and chair">
+        <form id="form"><input name="n" placeholder="Your name" aria-label="Your name" required><input type="email"
+                name="e" placeholder="Your email" aria-label="Your email" required><select name="s"
+                aria-label="Service">
+                <option>Events</option>
+                <option>Weddings</option>
+                <option>Photography</option>
+                <option>Short Form Content</option>
+                <option>Graphic Design</option>
+            </select><textarea name="m" rows="5" placeholder="Your message" aria-label="Your message"
+                required></textarea><button class="btn">Send Message</button>
+            <p id="status" role="status"></p>
+        </form>
+    </section>
+    <footer>
+        <div><img class="logo" src="img/logo.jpg" alt="Virel Media">
+            <p>Capture. Create. Inspire.</p>
+            <p class="social"><span>YouTube</span><span>Instagram</span><span>TikTok</span><span>X</span></p>
+        </div>
+        <nav><a href="#home">Home</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a
+                href="#graphic-design">Graphic Design</a><a href="#contact">Contact</a></nav><img class="shooter"
+            src="img/foot.jpg" alt=""><small>© 2026 Virel Media. All rights reserved.</small>
+    </footer>
+    <dialog id="view"><button id="close">Close</button>
+        <div></div>
+    </dialog>
+    <script src="script.js"></script>
+</body>
+
+</html>
